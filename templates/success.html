@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Success</title>
+</head>
+
+<body>
+    <h1>Upload Successful!</h1>
+
+    <p>Your file has been uploaded successfully to S3.</p>
+
+    <div>
+        <h2>File Details:</h2>
+        <ul>
+            <li><strong>Filename:</strong> {{ filename }}</li>
+            <li><strong>Bucket:</strong> {{ bucket }}</li>
+        </ul>
+    </div>
+
+    <hr>
+
+    <div>
+        <a href="/">Upload Another File</a> |
+        <a href="/files">View All Files</a>
+    </div>
+</body>
+
+</html>
