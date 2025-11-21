@@ -161,4 +161,4 @@ if __name__ == '__main__':
     print(f"Starting Flask app...")
     print(f"S3 Bucket: {S3_BUCKET_NAME}")
     print(f"AWS Region: {AWS_REGION}")
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    app.run(host='0.0.0.0', port=8080, debug=True)
